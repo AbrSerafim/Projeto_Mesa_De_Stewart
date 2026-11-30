@@ -1,3 +1,9 @@
+Madeira:
+    R = 19.22cm
+    M = 2.52g
+    J_G = 3.7236e-5kgm^2
+    J_O = 1.303e-4kgm^2
+    m = 2/5
 Metal Pequena:
     R = 12.61cm
     M = 8.27g
