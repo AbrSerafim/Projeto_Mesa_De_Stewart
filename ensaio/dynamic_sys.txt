@@ -1,0 +1,48 @@
+Madeira:
+    R = 19.22cm
+    M = 2.52g
+    J_G = 3.7236e-5kgm^2
+    J_O = 1.303e-4kgm^2
+    m = 2/5
+Metal Pequena:
+    R = 12.61cm
+    M = 8.27g
+    J_G = 5.26e-5kgm^2
+    J_O = 1.841e-4kgm^2
+    m = 2/5
+Metal Grande:
+    R = 12.46cm 
+    M = 63.95g
+    J_G = 3.9713e-4kgm^2
+    J_O = 1.390e-3kgm^2
+    m = 2/5
+Laranja:
+    R = 39.20cm
+    M = 2.79g
+    J_G = 2.86e-4kgm^2
+    J_O = 7.1472e-4kgm^2
+    m = 2/3
+
+a_G = (R^2 * P * S_phi(t)) / (4 * J_G + 2 * R^2 * m)
+v_G = (g / 2 / omega(t)) * (1 / (2 * m + 1)) * (C_phi0 - C_phi(t))
+
+y -> Cima
+x -> Direita
+n = y \wedge x
+phi = C^-1_(n \dot g)
+
+n = R * g
+
+R = R_y(beta) * R_x(gamma)
+
+R_y(beta) = [
+   [C_beta 0 S_beta]
+   [0 1 0]
+   [-S_beta 0 C_beta] 
+]
+
+R_x(gamma) = [
+   [1 0 0]
+   [0 C_gamma -S_gamma]
+   [0 S_gamma C_gamma] 
+]
